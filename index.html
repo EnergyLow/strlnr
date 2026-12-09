@@ -1,12 +1,13 @@
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#f5f6f7">
+    <meta name="theme-color" content="#202329">
     <meta name="description" content="Работа разнорабочим на стройке в ЛНР и ДНР. Ставка 3500 ₽ и бонус 1000 ₽. Связь с Владом.">
     <title>Работа на стройке — 3500 ₽ + бонус</title>
+    
+    <link rel="icon" id="dynamic-favicon" type="image/png" href="photo/winter_favicon.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,11 +15,23 @@
 <header class="hero">
     <nav class="nav container">
         <a href="#" class="logo"><span>■</span> СТРОЙКА | ЛНР</a>
-        <a href="tel:+79591673225" class="nav-phone">+7 959 167-32-25</a>
+        
+        <div class="nav-right">
+            <!-- Иконки соцсетей -->
+            <div class="nav-socials">
+                <a href="https://t.me/TPF_69" target="_blank" rel="noopener" class="nav-social-icon" title="Написать в Telegram">
+                    <img src="icon/Telegram.svg" alt="Telegram">
+                </a>
+                <a href="https://max.ru/u/f9LHodD0cOIFIzaCZDdaUdTjG05hnS5NEAAcbdjHFGYNK6sn6dejCvSWiI4" target="_blank" rel="noopener" class="nav-social-icon" title="Написать в MAX">
+                    <img src="icon/MAX.svg" alt="MAX">
+                </a>
+            </div>
+            <a href="tel:+79591673225" class="nav-phone">+7 959 167-32-25</a>
+        </div>
     </nav>
 
     <div class="hero-content container">
-        <div class="hero-text">
+        <div class="hero-text reveal">
             <div class="tag">
                 <span class="dot"></span>
                 НАБОР НА ОБЪЕКТЫ · ЛНР / ДНР
@@ -48,7 +61,7 @@
             </div>
         </div>
 
-        <div class="hero-card">
+        <div class="hero-card reveal">
             <div class="card-top">
                 <span>СТАВКА</span>
                 <span class="card-icon">↗</span>
@@ -66,48 +79,68 @@
             </div>
         </div>
     </div>
-
-    <div class="hero-decoration">СТРОЙКА | ЛНР</div>
 </header>
 
 <main>
-
-    <section class="conditions section container">
-        <div class="section-heading">
-            <span class="eyebrow">01 / УСЛОВИЯ</span>
-            <h2>Что предлагаю?</h2>
+    <!-- БЛОК 1: УСЛОВИЯ -->
+    <section class="section container">
+        <div class="reveal">
+            <div class="section-heading">
+                <span class="eyebrow">01 / УСЛОВИЯ</span>
+                <h2>Что предлагаю?</h2>
+            </div>
         </div>
 
-        <div class="conditions-grid">
-            <div class="condition">
-                <span class="condition-icon">₽</span>
-                <h3>3500 ₽</h3>
-                <p>Ставка за работу</p>
+        <div class="split-layout reveal">
+            <div class="split-image">
+                <img class="season-img" 
+                     data-summer="photo/suggesting.png" 
+                     data-winter="photo/winter_suggesting.png" 
+                     src="photo/winter_suggesting.png" 
+                     alt="Условия работы на стройке">
             </div>
-
-            <div class="condition">
-                <span class="condition-icon">+</span>
-                <h3>1000 ₽</h3>
-                <p>Бонус после первых 15 отработанных дней</p>
-            </div>
-
-            <div class="condition">
-                <span class="condition-icon">⌖</span>
-                <h3>ЛНР / ДНР</h3>
-                <p>Работа на объектах в регионах</p>
+            <div class="conditions-grid vertical">
+                <div class="condition">
+                    <span class="condition-icon">₽</span>
+                    <div>
+                        <h3>3500 ₽</h3>
+                        <p>Ставка за работу. На других объектах платят меньше.</p>
+                    </div>
+                </div>
+                <div class="condition">
+                    <span class="condition-icon">+</span>
+                    <div>
+                        <h3>1000 ₽</h3>
+                        <p>Бонус после первых 15 отработанных дней (если пришёл от меня).</p>
+                    </div>
+                </div>
+                <div class="condition">
+                    <span class="condition-icon">⌖</span>
+                    <div>
+                        <h3>ЛНР / ДНР</h3>
+                        <p>Работа на объектах в регионах. Официально и неофициально.</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
+    <!-- БЛОК 2: КАНДИДАТЫ -->
     <section class="requirements section">
-        <div class="container requirements-inner">
-            <div>
+        <div class="container requirements-inner reveal">
+            <div class="requirements-text">
                 <span class="eyebrow">02 / КАНДИДАТЫ</span>
                 <h2>Кому подойдёт работа?</h2>
                 <p class="requirements-description">
-                    Ищем совершеннолетних кандидатов, готовых выполнять
-                    строительные задачи и соблюдать правила безопасности на объекте.
+                    Ищем кандидатов (от 16 лет официально, с 13 лет неофициально при хорошей физической форме), готовых выполнять строительные задачи и соблюдать правила безопасности.
                 </p>
+                <div class="split-image mt-20">
+                    <img class="season-img" 
+                         data-summer="photo/questions.png" 
+                         data-winter="photo/winter_questions.png" 
+                         src="photo/winter_questions.png" 
+                         alt="Требования к кандидатам">
+                </div>
             </div>
 
             <div class="requirement-card">
@@ -115,62 +148,85 @@
                     <span class="requirement-number">01</span>
                     <div>
                         <h3>От 16 лет (Официально)</h3>
-                        <p>Набор совершеннолетних кандидатов тоже возможен.</p>
+                        <p>Также есть возможность неофициального трудоустройства с 13 лет.</p>
                     </div>
                 </div>
-
                 <div class="requirement-row">
                     <span class="requirement-number">02</span>
                     <div>
                         <h3>Физическая подготовка</h3>
-                        <p>Работа предполагает физическую активность.</p>
+                        <p>Работа предполагает физическую активность и выносливость.</p>
                     </div>
                 </div>
-
                 <div class="requirement-row">
                     <span class="requirement-number">03</span>
                     <div>
                         <h3>Желание работать</h3>
-                        <p>Главное — ответственно относиться к работе.</p>
+                        <p>Главное — ответственно относиться к работе и не подводить бригаду.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- БЛОК 3: СТАРТ -->
     <section class="steps section container">
-        <div class="section-heading">
-            <span class="eyebrow">03 / СТАРТ</span>
-            <h2>Как начать работать?</h2>
+        <div class="reveal">
+            <div class="section-heading">
+                <span class="eyebrow">03 / СТАРТ</span>
+                <h2>Как начать работать?</h2>
+            </div>
         </div>
 
-        <div class="steps-grid">
-            <div class="step">
-                <span class="step-number">01</span>
-                <h3>Напиши мне</h3>
-                <p>Свяжись со мной в Telegram или по телефону.</p>
+        <div class="split-layout reverse reveal">
+            <div class="steps-grid vertical">
+                <div class="step">
+                    <span class="step-number">01</span>
+                    <div>
+                        <h3>Напиши мне</h3>
+                        <p>Свяжись со мной в Telegram или по телефону.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <span class="step-number">02</span>
+                    <div>
+                        <h3>Получи информацию</h3>
+                        <p>Я скажу, где, когда и во сколько нужно быть.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <span class="step-number">03</span>
+                    <div>
+                        <h3>Выходи на объект</h3>
+                        <p>Подскажу, что взять с собой: одежду, еду (тормозок) и остальное.</p>
+                    </div>
+                </div>
             </div>
-
-            <div class="step">
-                <span class="step-number">02</span>
-                <h3>Получи информацию</h3>
-                <p>Я скажу, где, когда и во сколько нужно быть.</p>
-            </div>
-
-            <div class="step">
-                <span class="step-number">03</span>
-                <h3>Выходи на объект</h3>
-                <p>Подскажу, что взять с собой: одежду, еду и остальное необходимое.</p>
+            <div class="split-image">
+                <img class="season-img" 
+                     data-summer="photo/started.png" 
+                     data-winter="photo/winter_started.png" 
+                     src="photo/winter_started.png" 
+                     alt="Как начать работать">
             </div>
         </div>
     </section>
 
-    <section class="contact-section">
+    <!-- БЛОК 4: КОНТАКТЫ -->
+    <section class="contact-section reveal">
         <div class="container contact-inner">
             <div>
                 <span class="eyebrow">04 / КОНТАКТЫ</span>
                 <h2>Есть вопросы?<br><span>Пиши Владу.</span></h2>
-                <p>Обсудим работу и подберём подходящий объект.</p>
+                <p>Обсудим работу и подберём подходящий объект. Отвечаю быстро!</p>
+                
+                <div class="split-image mt-20 contact-img">
+                    <img class="season-img" 
+                         data-summer="photo/work.png" 
+                         data-winter="photo/winter_work.png" 
+                         src="photo/winter_work.png" 
+                         alt="Связь с Владом">
+                </div>
             </div>
 
             <div class="contact-card">
@@ -204,7 +260,7 @@
     <div class="container footer-inner">
         <a href="#" class="logo"><span>■</span> СТРОЙКА | ЛНР</a>
         <p>Работа начинается с сообщения.</p>
-        <a href="tel:+79591673225">Связаться с Владом    ↗</a>
+        <a href="tel:+79591673225">Связаться с Владом ↗</a>
     </div>
 </footer>
 
